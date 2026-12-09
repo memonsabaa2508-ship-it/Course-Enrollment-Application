@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "159505092131",
+    "project_id": "course-enrollment-app-52dbc",
+    "storage_bucket": "course-enrollment-app-52dbc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:159505092131:android:99ccdb74d8d50ad8892b96",
+        "android_client_info": {
+          "package_name": "com.example.course_enrollment_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHBHlRYS45fYCoyg587I1hAqaYureluTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
